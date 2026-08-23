@@ -50,7 +50,7 @@ export default function TestBandwidthPage() {
           ({downloadCount * 10} MB total requested)
         </div>
       </div>
-      <p>I'm the greatest to ever do it</p>
+      <p>Im the greatest to ever do it</p>
     </main>
   );
 }
